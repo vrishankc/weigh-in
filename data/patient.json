@@ -1,0 +1,10 @@
+{
+  "_note": "Fictional patient. All data in this repo is invented.",
+  "name": "Maria Alvarez",
+  "age": 68,
+  "condition": "Heart failure with reduced ejection fraction",
+  "discharged_days_ago": 6,
+  "medications": ["Furosemide 40 mg daily", "Metoprolol succinate 50 mg daily", "Lisinopril 10 mg daily"],
+  "clinic_phone": "555-0100",
+  "weights_lb": [183.2, 183.0, 183.4, 183.1, 183.6, 183.4, 183.8]
+}
