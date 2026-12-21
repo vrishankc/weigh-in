@@ -11,6 +11,8 @@ python eval.py
 
 Without an API key the app uses a keyword mock in place of the model. The UI shows which one is active.
 
+Watch the video here: [text](https://www.loom.com/share/96f3e45be6594900a38c5d42bbc0516c)
+
 ## Problem
 About 20% of Medicare patients hospitalized for heart failure are readmitted within 30 days ([GWTG-HF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4928632)). Patients are sent home with a zone chart and asked to monitor weight and symptoms themselves. Multiple-choice check-ins miss how patients describe symptoms. Free-text check-ins need a nurse to read each one.
 
